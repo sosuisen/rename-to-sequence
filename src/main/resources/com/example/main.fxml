@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="480.0" prefWidth="640.0" spacing="8.0"
+    xmlns="http://javafx.com/javafx/25.0.2" xmlns:fx="http://javafx.com/fxml/1"
+    fx:controller="com.example.MainController">
+    <Label fx:id="dropZone" styleClass="drop-zone" text="ここにファイルをドロップ"
+        maxWidth="Infinity" prefHeight="200.0"
+        onDragOver="#onDragOver" onDragDropped="#onDragDropped" />
+    <ListView fx:id="resultList" VBox.vgrow="ALWAYS" />
+</VBox>
